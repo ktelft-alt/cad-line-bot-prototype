@@ -1,0 +1,42 @@
+[
+  {
+    "title": "PDF印刷の方法",
+    "category": "印刷",
+    "url": "https://www.notion.so/example/pdf-print",
+    "video_url": "https://youtu.be/example-pdf-print",
+    "keywords": ["pdf", "PDF", "印刷", "出力", "プリント", "図面出力", "保存"],
+    "summary": "CAD図面をPDFとして出力する基本手順です。プリンタ選択、用紙サイズ、縮尺設定を確認します。"
+  },
+  {
+    "title": "レイヤ変更の基本",
+    "category": "作図",
+    "url": "https://www.notion.so/example/layer-change",
+    "video_url": "https://youtu.be/example-layer-change",
+    "keywords": ["レイヤ", "レイヤー", "layer", "線色", "線種", "変更", "移動"],
+    "summary": "線や図形を別レイヤに移動する方法、表示・非表示、線色変更の基本を説明します。"
+  },
+  {
+    "title": "尺度変更と印刷スケール",
+    "category": "印刷",
+    "url": "https://www.notion.so/example/scale-print",
+    "video_url": "https://youtu.be/example-scale-print",
+    "keywords": ["尺度", "縮尺", "スケール", "scale", "印刷倍率", "用紙", "A3", "A4"],
+    "summary": "図面の尺度、印刷倍率、用紙サイズが合わないときの確認手順です。"
+  },
+  {
+    "title": "文字化けしたときの確認",
+    "category": "トラブル",
+    "url": "https://www.notion.so/example/mojibake",
+    "video_url": "https://youtu.be/example-mojibake",
+    "keywords": ["文字化け", "文字", "フォント", "表示されない", "豆腐", "環境", "外字"],
+    "summary": "文字化けやフォント未表示が起きたときに確認するフォント設定と環境差分の対処です。"
+  },
+  {
+    "title": "線が印刷されない場合",
+    "category": "トラブル",
+    "url": "https://www.notion.so/example/line-not-printing",
+    "video_url": "https://youtu.be/example-line-not-printing",
+    "keywords": ["線", "印刷されない", "消える", "薄い", "線幅", "線色", "カラー", "白"],
+    "summary": "線色、線幅、レイヤ表示、印刷対象設定を順番に確認するトラブル対応です。"
+  }
+]
